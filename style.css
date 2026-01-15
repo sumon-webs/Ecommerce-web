@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Sheared style */
+body{
+      font-family: "Poppins", sans-serif;
+}
+
+#max-width{
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+#main-width{
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.p-style-1{
+    color: rgba(58, 58, 58, 1);
+    line-height: 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.p-style-2{
+    font-family: "Inter", sans-serif;
+    color: rgba(58, 58, 58, 1);
+    line-height: 143%;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.h1-style{
+    color: rgba(58, 58, 58, 1);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.btn{
+    color: #ffffff;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 41px;
+    background: rgba(224, 44, 109, 1);
+}
+
+.btn:hover{
+    background-color:#5e595b ;
+    cursor: pointer;
+}
+
+:root{
+    --flex:flex;
+    --primary-color:#ffffff;
+}
+
+.ammount{
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 1.3rem;
+}
+
+
+
+/* Hero section */
+.nav-bar{
+    display: var(--flex);
+    justify-content: space-between;
+    margin: 50px 0px;
+}
+
+.nav-ul{
+    list-style: none;
+    display: var(--flex);
+    gap: 27px;
+}
+
+
+
+.menu-link{
+    color: rgba(58, 58, 58, 1);
+    text-decoration: none;
+}
+
+.menu-link:hover,.fa-cart-shopping:hover,.fa-magnifying-glass:hover{
+    color: #573232b7;
+    cursor: pointer;
+}
+
+
+.hero-section{
+    display: var(--flex);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-description{
+    max-width: 41%;
+    display: var(--flex);
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+}
+
+
+
+.hero-image{
+    background: url("images/Circle\ design.svg");
+    width: 100%;
+    padding-bottom: 60px;
+    margin-bottom: 50px;
+}
+
+.hero-h1{
+    font-size: 52px;
+}
+
+/* Sponsor section */
+.sponsor-logo-container{
+    display: var(--flex);
+    justify-content: space-around;
+    border-top: 2px solid rgb(238, 238, 238);
+    border-bottom: 2px solid rgb(238, 238, 238);
+    padding: 30px 0px;
+    margin-bottom: 100px;
+}
+.logo:hover{
+    filter:invert(50%);
+    cursor: pointer;
+}
+
+/* Shopping section */
+.shopping-section{
+    display: var(--flex);
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+}
+
+.shopping-card-container{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.shopping-card{
+    display: var(--flex);
+    flex-direction: column;
+    text-align: start;
+    padding: 17px 17px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, 0.15);
+    background: rgba(255, 255, 255, 1);
+}
+
+.collection-image{
+    width: 100%;
+}
+
+.product-description{
+    display: var(--flex);
+    flex-direction: column;
+    gap: 14px;
+}
+
+.star{
+    margin: 6px 0px 9px 0px;
+}
+
+.fa-star{
+    color: #FB8200;
+}
+
+.see-more, .fa-arrow-right{
+    color: #E02C6D;
+}
+
+.see{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    cursor: pointer;
+}
+
+.see::after{
+    content: " →";
+  margin-left: 2px;
+}
+
+/* Feature secton */
+.feature-section{
+    display: var(--flex);
+    align-items: center;
+    gap: 96px;
+    margin-top: 100px;
+}
+
+.feature-description{
+    display: var(--flex);
+    flex-direction: column;
+    gap: 16px;
+    align-items: start;
+}
+
+.feature-h1{
+    font-size: 2.7rem;
+    color: rgba(58, 58, 58, 1);;
+}
+
+.feature-button{
+    border-radius: 5px;
+}
+
+footer{
+    margin-top: 90px;
+    background: rgba(10, 8, 38, 1);
+}
+
+.footer-section{
+    padding: 50px 0px;
+    text-align: center;
+}
+
+.footer-description{
+    display: var(--flex);
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-h1{
+    color: var(--primary-color);
+}
+
+.footer-icon{
+    margin-top: 12px;
+    display: var(--flex);
+    justify-content: center;
+    gap: 12px;
+}
+
+.fa-brands{
+    color: gainsboro;
+}
+
+.fa-brands:hover{
+    color: #5e595b;
+    cursor: pointer;
+}
